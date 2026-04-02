@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Frontend Mentor | Results summary component</title>
+  <style>
+    @font-face {
+      font-family: HankenGrotesk;
+      src: url(./assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+    }
+
+    * {
+      font-family: HankenGrotesk;
+      -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
+    }
+
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="lg:flex flex-col justify-center items-center h-screen lg:px-44">
+    <div class="lg:grid grid-cols-2 lg:shadow-2xl lg:rounded-3xl">
+      <div class="lg:rounded-3xl rounded-b-3xl bg-gradient-to-t from-[#3A2FED] to-[#6441FD] lg:py-16">
+        <p class="text-center pt-4 text-[#C7B6FF] font-semibold">Your Result</p>
+        <div class="flex justify-center mt-4">
+          <div
+            class="flex flex-col justify-center items-center bg-gradient-to-t from-[#4532EE] to-[#4B24CD] rounded-full w-[130px] h-[130px]">
+            <p class="font-bold text-5xl text-center text-white">76</p>
+            <p class="text-[#C7B6FF] font-semibold text-center text-xs pt-1.5">of 100</p>
+          </div>
+        </div>
+        <p class="text-center text-white pt-4 pb-2 font-semibold">Great</p>
+        <p class="text-center px-20 lg:px-16 pb-6 text-sm text-[#C7B6FF]">You scored higher than 65% of the people who have taken
+          these tests.</p>
+      </div>
+      <div class="mt-4 px-6">
+        <p class="text-[#4B4F63] font-bold">Summary</p>
+        <div class="mt-4 flex flex-col gap-y-4 text-[#4B4F63]">
+          <div class="bg-[#FFF6F5] rounded-xl p-4 flex justify-between"><span
+              class="font-bold text-[#F55] flex gap-x-4"><img src="./assets/images/icon-reaction.svg">Reaction</span>
+            <span><span class="font-bold">80</span> / 100</span>
+          </div>
+          <div class="bg-[#FFFBF2] rounded-xl p-4 flex justify-between"><span
+              class="font-bold text-[#FFB21E] flex gap-x-4"><img src="./assets/images/icon-memory.svg">Memory</span>
+            <span><span class="font-bold">92</span> / 100</span>
+          </div>
+          <div class="bg-[#F2FBFA] rounded-xl p-4 flex justify-between"><span
+              class="font-bold text-[#00BB8F] flex gap-x-4"><img src="./assets/images/icon-verbal.svg">Verbal</span>
+            <span><span class="font-bold">61</span> / 100</span>
+          </div>
+          <div class="bg-[#F3F3FD] rounded-xl p-4 flex justify-between"><span
+              class="font-bold text-[#1125D6] flex gap-x-4"><img src="./assets/images/icon-visual.svg">Visual</span>
+            <span><span class="font-bold">71</span> / 100</span>
+          </div>
+        </div>
+        <div class="flex justify-center mt-6">
+          <button
+            class="bg-[#303B59] text-white w-full p-4 rounded-full hover:bg-gradient-to-t from-[#3A2FED] to-[#6441FD] active:shadow-inner active:bg-gradient-to-b from-[#3A2FED] to-[#6441FD]">Continue</button>
+        </div>
+      </div>
+    </div>
+    <div class="mt-4 attribution font-light">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Tobias Jara</a>.
+    </div>
+  </div>
+</body>
+
+</html>
