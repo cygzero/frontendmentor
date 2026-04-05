@@ -165,6 +165,17 @@
   }
 }
 @layer utilities {
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
   .absolute {
     position: absolute;
   }
@@ -231,6 +242,9 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .rounded-\[10px\] {
+    border-radius: 10px;
+  }
   .rounded-\[20px\] {
     border-radius: 20px;
   }
@@ -285,6 +299,12 @@
   .tracking-\[0\.2px\] {
     --tw-tracking: 0.2px;
     letter-spacing: 0.2px;
+  }
+  .text-\[\#1F314F\] {
+    color: #1F314F;
+  }
+  .text-\[\#68778D\] {
+    color: #68778D;
   }
   .text-slate-500 {
     color: var(--color-slate-500);
